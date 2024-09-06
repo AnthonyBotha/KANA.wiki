@@ -1,1 +1,1 @@
-![database schema](https://res.cloudinary.com/dklsvbe1v/image/upload/v1725652889/airBnb_appacademy_uio85z.png)
+![database schema](https://res.cloudinary.com/dklsvbe1v/image/upload/v1725653251/habitica_db_schema_ci8e7f.png)
