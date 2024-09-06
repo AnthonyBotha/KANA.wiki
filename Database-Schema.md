@@ -1,1 +1,1 @@
-![database schema](https://drive.google.com/file/d/18pAfGZF9QiwlbPu4Lc2-wGwnaM3udS_B/view?usp=sharing)
+![database schema](https://res.cloudinary.com/dklsvbe1v/image/upload/v1725652889/airBnb_appacademy_uio85z.png)
