@@ -1,7 +1,7 @@
 Welcome to the KANA wiki!
 
-# User Stories
+## User Stories
 https://github.com/AnthonyBotha/KANA/wiki/User-Stories
 
-# Database Schema
+## Database Schema
 https://github.com/AnthonyBotha/KANA/wiki/Database-Schema
