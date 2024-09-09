@@ -3,7 +3,7 @@ Welcome to the KANA wiki!
 
 ## [Readme](https://github.com/AnthonyBotha/KANA/blob/main/README.md)
 
-## [User Stories] (https://github.com/AnthonyBotha/KANA/wiki/User-Stories)
+## [User Stories](https://github.com/AnthonyBotha/KANA/wiki/User-Stories)
 List of user stories for each feature
 
 ## [Database Schema](https://github.com/AnthonyBotha/KANA/wiki/Database-Schema)
