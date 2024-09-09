@@ -1,8 +1,7 @@
 Welcome to the KANA wiki!
 
-### Readme
-https://github.com/AnthonyBotha/KANA/blob/main/README.md
-
+### Readme 
+[Readme](https://github.com/AnthonyBotha/KANA/blob/main/README.md)
 ### User Stories
 https://github.com/AnthonyBotha/KANA/wiki/User-Stories
 
