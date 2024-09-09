@@ -1,1 +1,1 @@
-![database schema](https://res.cloudinary.com/dklsvbe1v/image/upload/v1725653251/habitica_db_schema_ci8e7f.png)
+![database schema](https://res.cloudinary.com/dklsvbe1v/image/upload/v1725902084/KANA_ia3u4h.png)
