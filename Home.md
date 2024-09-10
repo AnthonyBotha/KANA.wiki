@@ -16,5 +16,5 @@ Schema of the PostgresQL database
 ## [MVP Feature List](https://github.com/AnthonyBotha/KANA/wiki/MVP-Feature-List)
 Features include Tasks, Inventory, Rewards, Health & Experience Tracking, and more.
 
-## [Frontend Routes] (https://github.com/AnthonyBotha/KANA/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/AnthonyBotha/KANA/wiki/Frontend-Routes)
 Routes displayed at our frontend
