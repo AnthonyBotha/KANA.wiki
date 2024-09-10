@@ -202,4 +202,43 @@ User must be logged in
 * URL: /api/todos/:todoId
 * Deletes a To-Do for the current user. 
 
+## Inventory
+User must be logged in
+
+* Method:GET
+* URL: /api/inventory
+* Returns all the current user's items.
+
+* Method:POST
+* URL: /api/inventory
+* Creates an item for current user.
+
+* Method:Update
+* URL: /api/inventory
+* Updates an item for current user.
+
+* Method:Delete
+* URL: /api/inventory
+* Deletes an item for current user.
+
+## Rewards
+
+User must be logged in
+
+* Method:GET
+* URL: /api/rewards
+* Returns all the current user's rewards.
+
+* Method:POST
+* URL: /api/rewards
+* Creates a reward for current user.
+
+* Method:Update
+* URL: /api/rewards
+* Updates a reward for current user.
+
+* Method:Delete
+* URL: /api/inventory
+* Deletes a reward for current user.
+
 
