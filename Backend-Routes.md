@@ -41,8 +41,13 @@ User must be logged in
 
 ### Updates User's Avatar
 * Method: PUT
-* URL: /api/avatars/current
+* URL: /api/avatars/:avatarId
 * Edits the current user's Avatar
+
+### Deletes User's Avatar
+* Method: Deletes
+* URL: /api/avatars/:avatarId
+* Deletes the current user's Avatar
 
 
 ## Avatar Parts
@@ -208,7 +213,7 @@ User must be logged in
 User must be logged in
 
 * Method:GET
-* URL: /api/inventory
+* URL: /api/inventory/current
 * Returns all the current user's items.
 
 ### Post Item to User's Inventory
@@ -222,14 +227,14 @@ User must be logged in
 User must be logged in
 
 * Method:Update
-* URL: /api/inventory
+* URL: /api/inventory/:itemId
 * Updates an item for current user.
 
 ### Delete Item From User's Inventory
 User must be logged in
 
 * Method:Delete
-* URL: /api/inventory
+* URL: /api/inventory/:itemId
 * Deletes an item for current user.
 
 ## Rewards
@@ -240,7 +245,7 @@ User must be logged in
 User must be logged in
 
 * Method:GET
-* URL: /api/rewards
+* URL: /api/rewards/current
 * Returns all the current user's rewards.
 
 ### Create Reward For User
@@ -254,14 +259,14 @@ User must be logged in
 User must be logged in
 
 * Method:Update
-* URL: /api/rewards
+* URL: /api/rewards/:rewardId
 * Updates a reward for current user.
 
 ### Delete Reward For User
 User must be logged in
 
 * Method:Delete
-* URL: /api/rewards
+* URL: /api/rewards/:rewardId
 * Deletes a reward for current user.
 
 
