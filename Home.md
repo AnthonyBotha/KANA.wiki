@@ -7,7 +7,7 @@ Here you can find an introduction to KANA
 ## [User Stories](https://github.com/AnthonyBotha/KANA/wiki/User-Stories)
 List of user stories for each feature
 
-## [API Documentation](https://github.com/AnthonyBotha/KANA/wiki/API-Documentation)
+## [Backend-Routes](https://github.com/AnthonyBotha/KANA/wiki/Backend-Routes)
 List of API routes
 
 ## [Database Schema](https://github.com/AnthonyBotha/KANA/wiki/Database-Schema)
