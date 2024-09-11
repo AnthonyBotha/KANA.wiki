@@ -203,19 +203,30 @@ User must be logged in
 * Deletes a To-Do for the current user. 
 
 ## Inventory
+
+### Get User's Inventory
 User must be logged in
 
 * Method:GET
 * URL: /api/inventory
 * Returns all the current user's items.
 
+### Post Item to User's Inventory
+User must be logged in
+
 * Method:POST
 * URL: /api/inventory
 * Creates an item for current user.
 
+### Update Item to User's Inventory
+User must be logged in
+
 * Method:Update
 * URL: /api/inventory
 * Updates an item for current user.
+
+### Delete Item From User's Inventory
+User must be logged in
 
 * Method:Delete
 * URL: /api/inventory
@@ -225,20 +236,32 @@ User must be logged in
 
 User must be logged in
 
+### Get User's Rewards
+User must be logged in
+
 * Method:GET
 * URL: /api/rewards
 * Returns all the current user's rewards.
+
+### Create Reward For User
+User must be logged in
 
 * Method:POST
 * URL: /api/rewards
 * Creates a reward for current user.
 
+### Update Reward For User
+User must be logged in
+
 * Method:Update
 * URL: /api/rewards
 * Updates a reward for current user.
 
+### Delete Reward For User
+User must be logged in
+
 * Method:Delete
-* URL: /api/inventory
+* URL: /api/rewards
 * Deletes a reward for current user.
 
 
