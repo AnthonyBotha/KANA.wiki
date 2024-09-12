@@ -1,1 +1,1 @@
-![database schema](https://res.cloudinary.com/dklsvbe1v/image/upload/v1726183229/KANA_2_wu8mml.png)
+![database schema](https://res.cloudinary.com/dklsvbe1v/image/upload/v1726183297/KANA_4_vnmknp.png)
