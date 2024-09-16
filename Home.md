@@ -1,6 +1,6 @@
 Welcome to the KANA wiki!
 
-## [Live Link](https://kana-45i8.onrender.com/)
+## [Live Link](https://github.com/AnthonyBotha/KANA/wiki/Live-Link)
 https://kana-45i8.onrender.com/
 
 ## [Readme](https://github.com/AnthonyBotha/KANA/blob/main/README.md)
