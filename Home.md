@@ -1,5 +1,7 @@
 Welcome to the KANA wiki!
 
+## [Live Link](https://kana-45i8.onrender.com/)
+https://kana-45i8.onrender.com/
 
 ## [Readme](https://github.com/AnthonyBotha/KANA/blob/main/README.md)
 Here you can find an introduction to KANA
