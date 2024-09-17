@@ -41,12 +41,12 @@ User must be logged in
 
 ### Updates User's Avatar
 * Method: PUT
-* URL: /api/avatars/:avatarId
+* URL: /api/avatars
 * Edits the current user's Avatar
 
 ### Deletes User's Avatar
 * Method: Deletes
-* URL: /api/avatars/:avatarId
+* URL: /api/avatars
 * Deletes the current user's Avatar
 
 
