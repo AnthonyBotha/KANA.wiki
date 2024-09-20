@@ -7,20 +7,25 @@
 ### Get Current User:
 
 * Method: GET
-* URL: /api/session
+* URL: /api/auth
 * Returns information about the current logged-in user or null if no user is logged in.
 
 ### Log In User:
 
 * Method: POST
-* URL: /api/session
+* URL: /api/auth/login
 * Requires credential (email or username) and password in the request body.
 * Returns user information upon successful login.
+
+### Logout a User
+* Method: GET
+* URL: /api/auth/logout
+* Logouts the current User 
 
 ### Sign Up User:
 
 * Method: POST
-* URL: /api/users
+* URL: /api/signup
 * Creates a new user and logs them in.
 * Requires firstName, lastName, email, username, and password in the request body.
 
@@ -54,47 +59,47 @@ User must be logged in
 
 ### Get all Body options
 * Method: GET
-* URL: /api/bodies
+* URL: /api/parts/bodies
 * Gets all the body options to build the avatar
 
 ### Get all Head options
 * Method: GET
-* URL: /api/heads
+* URL: /api/parts/heads
 * Gets all the head options to build the avatar
 
 ### Get all Eyes options
 * Method: GET
-* URL: /api/eyes
+* URL: /api/parts/eyes
 * Gets all the eyes options to build the avatar
 
 ### Get all Mouth options
 * Method: GET
-* URL: /api/mouths
+* URL: /api/parts/mouths
 * Gets all the mouth options to build the avatar
 
 ### Get all Antennae options
 * Method: GET
-* URL: /api/antennas
+* URL: /api/parts/antennas
 * Gets all the antennas options to build the avatar
 
 ### Get all Neck options
 * Method: GET
-* URL: /api/necks
+* URL: /api/parts/necks
 * Gets all the neck options to build the avatar
 
 ### Get all Ear options
 * Method: GET
-* URL: /api/ears
+* URL: /api/parts/ears
 * Gets all the ear options to build the avatar
 
 ### Get all Nose options
 * Method: GET
-* URL: /api/noses
+* URL: /api/parts/noses
 * Gets all the nose options to build the avatar
 
 ### Get all Background options
 * Method: GET
-* URL: /api/background
+* URL: /api/parts/background
 * Gets all the backgrounds options to build the avatar
 
 
